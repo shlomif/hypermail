@@ -45,7 +45,7 @@ int find_max_msgnum(void);
 int is_empty_archive(void);
 void symlink_latest(void);
 struct emailsubdir *msg_subdir(int, time_t);
-char *msg_href(struct emailinfo *, struct emailinfo *, int);
+char *msg_href(struct emailinfo *, struct emailinfo *, bool);
 char *msg_relpath(struct emailinfo *, struct emailinfo *);
 char *articlehtmlfilename(struct emailinfo *);
 char *htmlfilename(const char *, struct emailinfo *, const char *);

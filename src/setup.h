@@ -1,7 +1,7 @@
 #ifndef __SETUP_H
 #define __SETUP_H
 
-typedef int bool;
+// typedef int bool;
 
 struct Config {
     char *label;		/* the real-name of what to set */
